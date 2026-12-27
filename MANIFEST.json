@@ -1,8 +1,8 @@
 {
   "algorithm": "sha256",
   "sha256": {
-    "NOTICE.md": "6397a58191eccba7e575040f070c2a689e68249b8d8ff8db5d4bf33f324f7f3e",
-    "README.md": "afd343f360ad78dff5e9633f256e7388b9e60f8c5de0c803d5c19a37b1081179",
+    "NOTICE.md": "f74cfcc6a70a5aa29726caa8cf5551b41b418a5f964d935813f67cafc92a26db",
+    "README.md": "f27d517f874a4e934913e37417812e43e04ec63c84553832156a72caee076ac8",
     "RESULT.json": "18d757b63a9c3c2e8b49c55255052ad15fbe58aadf6dca1d27ac9edd6eb28059",
     "duogain124_opt10.json": "4d0b5ba2690162d8fdc98ce582c88f00d6dec87d2076cefa90e1c6500d9fb39a",
     "replay.py": "f1533ad1805e7ac601e23000d95b4e94e8fceeef90f5471cb4f5e82a416acd1e",

@@ -34,7 +34,7 @@ Reproduce (Python ≥ 3.10, stdlib only):
 python3 -B replay.py
 ```
 
-## Attribution & AI disclosure
+## Attribution
 
 - Upstream certificate & theorem: `Puniru01/frankl-4042` @ `89ce975f63f5c2d6680535bca9ca1281b4c7088a` (Shao–Zhou), and `d3lefts/d3lefts` `6a` (`5af85ce`) reserve-only methodology.
-- Retuned `duogain124_opt10.json` (`ρ = 0.00001`) and `replay.py`: Priyam Awasthi, assisted by Antigravity (Google DeepMind).
+- Retuned `duogain124_opt10.json` (`ρ = 0.00001`) and `replay.py`: Priyam Awasthi (AI-assisted: Antigravity).
