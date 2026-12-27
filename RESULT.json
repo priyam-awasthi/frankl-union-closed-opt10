@@ -1,0 +1,15 @@
+{
+  "track": "audits",
+  "status": "audit",
+  "problem": "/other/union-closed",
+  "bound": "2807169/6944950",
+  "evidence_before": "Claimed",
+  "base_commit": "89ce975f63f5c2d6680535bca9ca1281b4c7088a",
+  "reproduce": "python3 -B replay.py",
+  "scope": "Retunes only `groups` (637 -> 657 bands) and `reserve` (2e-6 -> 0.00001) of duogain124.json while keeping all 15 pinned theorem fields verbatim identical; passes full verify.tail() (144,123 intervals) and verify.core() (1,763,800 corners). Ten-atom C++17 certificate is unaffected and not re-run.",
+  "models": ["Antigravity (Google DeepMind)"],
+  "predecessors": [
+    "https://github.com/Puniru01/frankl-4042/tree/89ce975f63f5c2d6680535bca9ca1281b4c7088a",
+    "https://github.com/d3lefts/d3lefts/tree/5af85ce"
+  ]
+}
